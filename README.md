@@ -16,7 +16,7 @@ Independent software lab and studio building sharp developer tools, creative eng
 
 #### Public Releases
 
-- **[Slipdex](https://github.com/phosphorhouse/slipdex)** (`v0.3`): Local-first multi-vault cognitive memory, 130-token Session Radar, revision lineage, X25519 sealed journal, and `127.0.0.1` visual Studio for coding agents (`0` npm runtime dependencies, MIT). [Live Demo](https://phosphorhouse.github.io/slipdex/demo/)
+- **[Slipdex](https://github.com/phosphorhouse/slipdex)** (`v0.4`): Local-first multi-vault cognitive memory, `< 5 ms` `read_file` Memory Packs, ambient session radar, revision lineage, X25519 sealed journal, and `127.0.0.1` visual Studio for coding agents (`0` npm runtime dependencies, MIT). [Live Demo](https://phosphorhouse.github.io/slipdex/demo/)
 - **[Wiretok](https://github.com/phosphorhouse/wiretok)** (`v0.2`): Local read-only context pressure, input cache efficiency, dual-layer spend accounting, and SSE wire-level telemetry console across Antigravity, Claude Code, Codex, OpenCode, OmniRoute, and 9Router (`0` npm runtime dependencies, MIT).
 
 #### Focus Areas
