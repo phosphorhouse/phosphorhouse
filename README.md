@@ -1,28 +1,26 @@
-<div align="center">
+![Phosphorhouse. Tools, games and systems.](./banner.webp)
 
-![Phosphorhouse](./banner.webp)
+# Phosphorhouse
 
-[![Local-First](https://img.shields.io/badge/architecture-100%25%20local-00c896?style=flat-square)](https://github.com/phosphorhouse)
-[![Zero Dependencies](https://img.shields.io/badge/runtime%20deps-0-1f6feb?style=flat-square)](https://github.com/phosphorhouse)
-[![License: MIT](https://img.shields.io/badge/open%20source-MIT-8b949e?style=flat-square)](https://github.com/phosphorhouse)
+An independent software lab working on developer tools and real-time graphics. Some projects start with a question about a running model. Others start with light falling across a room.
 
-</div>
+[Open the memory studio](https://phosphorhouse.github.io/slipdex/demo/) &nbsp; · &nbsp; [Play Kilnbreak](https://phosphorhouse.github.io/kilnbreak/)
 
----
+## Working with models
 
-### phosphor house
+| Project | What you can do |
+| :--- | :--- |
+| [Slipdex](https://github.com/phosphorhouse/slipdex) | Find a decision from an earlier session, see how it changed and bring it into another coding tool. The memory store lives in SQLite on your machine. |
+| [Wiretok](https://github.com/phosphorhouse/wiretok) | Watch context fill up during a turn. Inspect token use, cache reuse and response speed across coding tools. |
+| [Strata](https://github.com/phosphorhouse/Strata) | Explore an experimental fork for local Qwen inference, with quantized weights and speculative decoding. |
 
-Independent software lab and studio building sharp developer tools, creative engines, and interactive systems that glow a little too green.
+## Real-time graphics
 
-#### Public Releases
+**[Kilnbreak](https://github.com/phosphorhouse/kilnbreak)** is a browser game set in a sunlit concrete foundry. The source shows how the scene is built with Three.js and TSL shaders, with a WebGL 2 fallback for browsers without WebGPU.
 
-- **[Slipdex](https://github.com/phosphorhouse/slipdex)** (`v0.4`): Local-first multi-vault cognitive memory, `< 5 ms` `read_file` Memory Packs, ambient session radar, revision lineage, X25519 sealed journal, and `127.0.0.1` visual Studio for coding agents (`0` npm runtime dependencies, MIT). [Live Demo](https://phosphorhouse.github.io/slipdex/demo/)
-- **[Wiretok](https://github.com/phosphorhouse/wiretok)** (`v0.2`): Local read-only context pressure, input cache efficiency, dual-layer spend accounting, and SSE wire-level telemetry console across Antigravity, Claude Code, Codex, OpenCode, OmniRoute, and 9Router (`0` npm runtime dependencies, MIT).
+<details>
+<summary>Türkçe</summary>
 
-#### Focus Areas
+Phosphorhouse, geliştirici araçları ve gerçek zamanlı grafikler üzerine çalışan bağımsız bir yazılım stüdyosu. Slipdex ile geçmiş kararları bulabilir, Wiretok ile model kullanımını izleyebilirsin. Strata yerel model çalıştırma deneylerini içeriyor. Kilnbreak'i kurulum yapmadan tarayıcıda oynayabilirsin.
 
-- **Developer Tools & Telemetry:** Local-first observability, structured agent memory, runtime diagnostics, and fast command-line tooling built for daily engineering.
-- **Interactive Systems & Games:** Tactile simulations and systems-driven satire, including **BUY THE RUMOR** *(Sell the News)*.
-- **Creative & Rendering Tooling:** Procedural shaders, 2D/3D stylization pipelines, and high-contrast visual craft.
-
-> *Sharp tools. Strange worlds. High contrast.*
+</details>
