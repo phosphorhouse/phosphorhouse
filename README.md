@@ -1,4 +1,7 @@
-![Phosphorhouse](./banner.webp)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./banner.webp">
+  <img src="./banner.gif" width="100%" alt="A programmer tests rain in a tram simulation while a pink axolotl swims beside her monitors.">
+</picture>
 
 ## Phosphorhouse
 
