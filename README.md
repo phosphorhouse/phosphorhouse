@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./night-shift-still.webp">
-  <img src="./night-shift.webp" width="100%" alt="A programmer tests rain in a tram simulation while a pink axolotl swims beside her monitors.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./night-shift-05-still.webp">
+  <img src="./night-shift-05.avif" width="100%" alt="A programmer at her desk on a rainy night, with a pink axolotl swimming beside three monitors.">
 </picture>
 
 ## Phosphorhouse
